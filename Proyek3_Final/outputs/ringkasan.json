@@ -1,0 +1,12 @@
+{
+  "file_sumber": "dataset_analitiksainsdata_2026-11-19_10-15-03-828.csv",
+  "jumlah_baris_awal": 300,
+  "jumlah_unggahan_bersih": 300,
+  "jumlah_akun": 3,
+  "jumlah_kolom_sumber": 1822,
+  "likes_tidak_tersedia": 74,
+  "tanggal_awal": "2025-12-22 21:37:10",
+  "tanggal_akhir": "2026-11-19 10:25:55",
+  "nlp": "TF-IDF unigram/bigram + NMF; 6 topik; 300 caption dianalisis.",
+  "file_excel": "Hasil_Analisis_Instagram_BRIN_BRIDA.xlsx"
+}

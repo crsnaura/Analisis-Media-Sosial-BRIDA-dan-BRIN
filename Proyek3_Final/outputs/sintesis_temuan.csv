@@ -1,0 +1,10 @@
+﻿Akun,Temuan berbasis data,Bukti kuantitatif,Interpretasi terbatas
+BRIDA Surabaya,Ketersediaan likes,53.0% unggahan tidak memiliki likes valid,Perbandingan performa berbasis likes tidak setara; bukan bukti rendahnya minat audiens.
+BRIDA Surabaya,Komposisi format,Video: 59; Sidecar: 25; Image: 16,Menunjukkan pilihan format pada sampel 100 unggahan; belum membuktikan format paling efektif.
+BRIDA Provinsi Jawa Timur,Ketersediaan likes,20.0% unggahan tidak memiliki likes valid,Perbandingan performa berbasis likes tidak setara; bukan bukti rendahnya minat audiens.
+BRIDA Provinsi Jawa Timur,Komposisi format,Image: 47; Sidecar: 41; Video: 12,Menunjukkan pilihan format pada sampel 100 unggahan; belum membuktikan format paling efektif.
+BRIN,Ketersediaan likes,1.0% unggahan tidak memiliki likes valid,Perbandingan performa berbasis likes tidak setara; bukan bukti rendahnya minat audiens.
+BRIN,Komposisi format,Sidecar: 56; Video: 27; Image: 17,Menunjukkan pilihan format pada sampel 100 unggahan; belum membuktikan format paling efektif.
+Lintas akun,Periode pengamatan berbeda,Periksa tanggal awal dan akhir pada Tahap 1,Jumlah dan rata-rata antar akun perlu dibaca dengan memperhatikan perbedaan jendela waktu.
+Lintas akun,Teks komentar tidak tersedia lengkap,"Kolom jumlah komentar tersedia, bukan korpus komentar",Tidak dapat menyimpulkan sentimen atau opini audiens.
+Lintas akun,Topik caption merupakan hasil model NLP,TF-IDF unigram/bigram + NMF; 6 topik; 300 caption dianalisis.,Kata kunci dan contoh caption perlu divalidasi manusia sebelum topik diberi nama final.

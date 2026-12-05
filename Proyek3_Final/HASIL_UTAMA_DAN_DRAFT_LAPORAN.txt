@@ -1,0 +1,58 @@
+HASIL UTAMA PROYEK 3
+Analisis Performa dan Strategi Komunikasi Digital Instagram BRIN dan BRIDA
+
+1. TUJUAN DAN RUANG LINGKUP
+Analisis dilakukan untuk menggambarkan karakteristik konten, pola publikasi, tema caption, serta metrik interaksi yang tersedia pada tiga akun Instagram: BRIDA Kota Surabaya, BRIDA Provinsi Jawa Timur, dan BRIN. Unit analisis adalah unggahan Instagram, bukan pengguna atau audiens.
+
+2. DATA DAN METODE
+Dataset yang digunakan hanya file hasil scraping yang diberikan, berisi 300 unggahan (100 unggahan per akun) dan 1.822 kolom sumber. Tahapan meliputi audit data, preprocessing, EDA deskriptif, ekstraksi hashtag, analisis teks menggunakan TF-IDF unigram/bigram dan Non-negative Matrix Factorization (NMF), sintesis temuan, prioritisasi masalah, serta penyusunan rekomendasi.
+
+3. HASIL TAHAP 1 — AUDIT DATA
+Ditemukan 300 baris awal dan 300 unggahan setelah deduplikasi. Ketiga akun masing-masing memiliki 100 unggahan. Periode data berbeda: BRIDA Surabaya 10 September–18 November 2026 (70 hari), BRIDA Provinsi Jawa Timur 22 Desember 2025–13 November 2026 (326 hari), dan BRIN 17 Agustus–19 November 2026 (95 hari). Dengan demikian, jumlah sampel seimbang tetapi jendela pengamatan tidak sama.
+
+4. HASIL TAHAP 2 — EDA
+Sebanyak 74 unggahan tidak memiliki nilai likes yang valid. Ketersediaan likes adalah 47% pada BRIDA Surabaya, 80% pada BRIDA Provinsi Jawa Timur, dan 99% pada BRIN. Nilai -1 diperlakukan sebagai data hilang, bukan nol.
+
+Komposisi format unggahan:
+- BRIDA Surabaya: 59 Video, 25 Sidecar, 16 Image.
+- BRIDA Provinsi Jawa Timur: 47 Image, 41 Sidecar, 12 Video.
+- BRIN: 56 Sidecar, 27 Video, 17 Image.
+
+Rata-rata panjang caption (kata): BRIDA Surabaya 66,81; BRIDA Provinsi Jawa Timur 86,87; BRIN 73,44. Rata-rata hashtag per unggahan: BRIDA Surabaya 4,59; BRIDA Provinsi Jawa Timur 3,47; BRIN 4,16.
+
+Rata-rata interaksi tercatat (likes + komentar) dihitung hanya pada unggahan yang memiliki likes valid: BRIDA Surabaya 53,11 (47 unggahan valid), BRIDA Provinsi Jawa Timur 52,06 (80 unggahan valid), dan BRIN 1.763,51 (99 unggahan valid). Median masing-masing adalah 32, 20, dan 961. Angka ini bersifat deskriptif dan tidak boleh langsung dipakai untuk menyatakan akun mana yang lebih efektif, karena cakupan likes dan periode pengamatan berbeda serta karakter audiens tidak diketahui.
+
+5. HASIL TAHAP 3 — NLP
+Caption dibersihkan dari URL, mention, simbol yang tidak diperlukan, dan spasi berlebih. Hashtag diekstrak terpisah. Representasi teks menggunakan TF-IDF unigram/bigram dan pengelompokan topik menggunakan NMF. Model menghasilkan enam kelompok topik awal:
+1) Informasi kebijakan dan program inovasi daerah (terkait kata kunci Jawa Timur, kebijakan, pembangunan, POIN).
+2) Edukasi lingkungan dan Kebun Raya Mangrove (mangrove, kebun raya, Surabaya).
+3) Promosi riset dan pameran inovasi BRIN/IISE (IISE, riset, teknologi, ICE BSD).
+4) Publikasi kegiatan inovasi daerah/Inovboyo (Inovboyo, showcase, inovasi Surabaya).
+5) Kampanye edukasi dan peringatan tematik (hari, selamat hari, riset/inovasi, laut).
+6) Ucapan resmi dan pesan seremonial (keluarga, mengucapkan, selamat, tahun).
+
+Label topik tersebut adalah interpretasi sementara dari kata kunci dan contoh caption, bukan kategori resmi. Sebelum dipakai sebagai kesimpulan final, peneliti perlu memeriksa contoh caption pada sheet Tahap 3 dan menyempurnakan labelnya secara manual.
+
+6. HASIL TAHAP 4 — SINTESIS TEMUAN
+Temuan utama adalah perbedaan komposisi format antar akun, ketidakseragaman ketersediaan likes, dan perbedaan periode sampel. Analisis caption memperlihatkan beberapa kelompok tema yang berkaitan dengan program inovasi daerah, edukasi lingkungan, promosi riset, kegiatan Inovboyo, kampanye/peringatan, serta ucapan resmi. Dataset belum menyediakan teks komentar lengkap sehingga opini atau sentimen audiens tidak dapat disimpulkan.
+
+7. HASIL TAHAP 5 — PEMECAHAN MASALAH
+Masalah prioritas untuk kualitas analisis adalah (1) kelengkapan metrik likes tidak konsisten, dan (2) periode pengamatan antar akun tidak identik. Ketiadaan teks komentar lengkap membatasi evaluasi respons audiens. Hasil NMF juga perlu validasi manual. Penyebab teknis mengapa likes tidak tersedia tidak dapat dipastikan hanya dari CSV; perlu pemeriksaan URL dan metode scraping.
+
+Skor prioritas dalam workbook merupakan penilaian awal menggunakan dampak analitis, kekuatan bukti, dan keterkendalian. Skor ini adalah alat bantu keputusan yang transparan, bukan hasil pengukuran eksternal.
+
+8. HASIL TAHAP 6 — REKOMENDASI
+Rekomendasi yang diajukan: (1) standarisasi pencatatan metrik per unggahan; (2) samakan periode kalender untuk evaluasi lintas akun; (3) kategorikan tujuan konten sebelum membandingkan format; (4) validasi label topik NLP bersama tim konten; dan (5) bila evaluasi respons audiens dibutuhkan, tentukan sumber umpan balik yang sah dan disetujui instansi. KPI dan penanggung jawab pada workbook adalah usulan yang perlu dikonfirmasi pengelola akun.
+
+9. KESIMPULAN
+Dataset dapat digunakan untuk menggambarkan pola konten dan publikasi pada 300 unggahan dari tiga akun Instagram. Analisis menemukan variasi komposisi format, perbedaan tema caption, serta keterbatasan kualitas dan keseragaman metrik interaksi. Pendekatan NLP TF-IDF dan NMF membantu mengelompokkan tema caption menjadi enam topik awal. Namun, karena ketersediaan likes tidak seragam, periode sampel berbeda, tidak tersedia jumlah followers, dan teks komentar lengkap tidak tersedia, penelitian ini belum dapat mengukur engagement rate berbasis followers, menyimpulkan sentimen audiens, atau membuktikan efektivitas komunikasi secara kausal. Rekomendasi utama adalah memperbaiki standardisasi data dan proses evaluasi konten.
+
+10. BATASAN YANG WAJIB DICANTUMKAN
+- Sampel hanya 100 unggahan per akun dan tidak mewakili seluruh riwayat akun.
+- Periode pengamatan berbeda antar akun.
+- Likes -1 diperlakukan sebagai missing.
+- Tidak ada jumlah followers historis.
+- Tidak ada teks seluruh komentar.
+- NLP hanya memodelkan caption; hasil topik perlu validasi manual.
+- Interaksi tidak sama dengan dampak program atau kualitas komunikasi.
+- Rekomendasi adalah usulan, bukan kebijakan yang sudah disetujui BRIDA/BRIN.
